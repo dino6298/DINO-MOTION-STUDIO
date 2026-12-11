@@ -1,0 +1,23 @@
+{
+  "groups": [
+    "100 preset variants validated and parity checked",
+    "origin, delay, loop, position modes, orient",
+    "text modes including Unicode and numeric grouping",
+    "easing endpoints and hold boundary",
+    "parented absolute position mock anchor conversion",
+    "malformed imports, parent cycle, duplicate key, asset MIME",
+    "v0.2 migration including relative end",
+    "JSX syntax and export preconditions (not AE execution)",
+    "30 layers, 5100 keys, 1000 evaluation frames"
+  ],
+  "groupCount": 9,
+  "scalarAssertions": 105020,
+  "maxAbsDifference": 9.489866670264746e-10,
+  "stress": {
+    "layers": 30,
+    "keys": 5100,
+    "frames": 1000,
+    "engineMs": 33.495330000000024,
+    "engineMsPerFrame": 0.033495330000000025
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "checks": [
+    "100 preset buttons",
+    "slide creates independent tracks",
+    "independent scale key",
+    "undo",
+    "redo",
+    "path curve",
+    "custom overshoot",
+    "canvas drag",
+    "zoom",
+    "fit",
+    "add text layer",
+    "counter output",
+    "typewriter",
+    "countdown",
+    "parent assigned",
+    "cycle rejected",
+    "JSON download",
+    "JSX download",
+    "bake download",
+    "import project",
+    "invalid import safe",
+    "quick workspace",
+    "expert workspace",
+    "design workspace",
+    "playback progresses",
+    "pause",
+    "stress 30 layers 5100 keys",
+    "no page runtime errors"
+  ],
+  "count": 28,
+  "errors": [],
+  "stress": {
+    "layers": 30,
+    "keys": 5100,
+    "loadMs": 109.69999999995343,
+    "drawMedianMs": 1.9000000001396984,
+    "drawP95Ms": 8.599999999860302
+  },
+  "storage": "not verified: sandbox navigation blocked; set_content opaque origin"
+}
